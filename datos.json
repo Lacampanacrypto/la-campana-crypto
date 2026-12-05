@@ -1,0 +1,361 @@
+{
+ "actualizado": "2026-12-05T23:00:01+00:00",
+ "cripto": {
+  "monedas": [
+   {
+    "s": "BTC",
+    "precio": 43168.0,
+    "cambio24h": -5.88,
+    "max24h": 45987.0,
+    "min24h": 41034.0
+   },
+   {
+    "s": "ETH",
+    "precio": 1325.93,
+    "cambio24h": -5.13,
+    "max24h": 1429.32,
+    "min24h": 1253.92
+   },
+   {
+    "s": "SOL",
+    "precio": 56.38,
+    "cambio24h": 0.16,
+    "max24h": 58.09,
+    "min24h": 53.21
+   }
+  ],
+  "global": {
+   "dominancia_btc": 52.97,
+   "cap_total": 1635397481172.0,
+   "cap_cambio24h": -10.55,
+   "volumen24h": 219920549674.0
+  }
+ },
+ "miedo_codicia": {
+  "hoy": {
+   "valor": 9,
+   "etiqueta": "Extreme Fear"
+  },
+  "ayer": {
+   "valor": 6,
+   "etiqueta": "Extreme Fear"
+  },
+  "semana": {
+   "valor": 10,
+   "etiqueta": "Extreme Fear"
+  },
+  "mes": {
+   "valor": 50,
+   "etiqueta": "Neutral"
+  }
+ },
+ "btc_niveles": {
+  "vwap_diario": 43553.0,
+  "apertura_diaria": 45429.0,
+  "apertura_semanal": 59937.0,
+  "max_dia": 45871.0,
+  "min_dia": 40811.0
+ },
+ "futuros": [
+  {
+   "s": "NQ",
+   "nombre": "Futuros Nasdaq-100",
+   "precio": 26937.75,
+   "ref": 26937.75,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "ES",
+   "nombre": "Futuros S&P 500",
+   "precio": 7305.0,
+   "ref": 7305.0,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "Nikkei",
+   "nombre": "Japón",
+   "precio": 59976.01,
+   "ref": 59944.73,
+   "cambio_pct": 0.05,
+   "cambio": 31.281
+  },
+  {
+   "s": "Hang Seng",
+   "nombre": "Hong Kong",
+   "precio": 22272.52,
+   "ref": 22272.52,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "Stoxx 600",
+   "nombre": "Europa",
+   "precio": 656.91,
+   "ref": 656.6,
+   "cambio_pct": 0.05,
+   "cambio": 0.31
+  }
+ ],
+ "tasas": [
+  {
+   "s": "US10Y",
+   "nombre": "Bono a 10 años (%)",
+   "precio": 5.02,
+   "ref": 5.02,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "DXY",
+   "nombre": "Índice dólar",
+   "precio": 104.94,
+   "ref": 104.9,
+   "cambio_pct": 0.04,
+   "cambio": 0.045
+  },
+  {
+   "s": "VIX",
+   "nombre": "Volatilidad",
+   "precio": 21.65,
+   "ref": 21.67,
+   "cambio_pct": -0.09,
+   "cambio": -0.02
+  }
+ ],
+ "megacaps": [
+  {
+   "s": "NVDA",
+   "nombre": "Nvidia",
+   "precio": 133.63,
+   "ref": 138.81,
+   "cambio_pct": -3.73,
+   "cambio": -5.18
+  },
+  {
+   "s": "AAPL",
+   "nombre": "Apple",
+   "precio": 344.94,
+   "ref": 345.87,
+   "cambio_pct": -0.27,
+   "cambio": -0.93
+  },
+  {
+   "s": "MSFT",
+   "nombre": "Microsoft",
+   "precio": 446.49,
+   "ref": 450.0,
+   "cambio_pct": -0.78,
+   "cambio": -3.506
+  },
+  {
+   "s": "AMZN",
+   "nombre": "Amazon",
+   "precio": 252.0,
+   "ref": 254.52,
+   "cambio_pct": -0.99,
+   "cambio": -2.52
+  },
+  {
+   "s": "META",
+   "nombre": "Meta",
+   "precio": 617.9,
+   "ref": 625.7,
+   "cambio_pct": -1.25,
+   "cambio": -7.8
+  },
+  {
+   "s": "GOOGL",
+   "nombre": "Alphabet",
+   "precio": 281.89,
+   "ref": 285.39,
+   "cambio_pct": -1.23,
+   "cambio": -3.499
+  },
+  {
+   "s": "TSLA",
+   "nombre": "Tesla",
+   "precio": 405.32,
+   "ref": 410.65,
+   "cambio_pct": -1.3,
+   "cambio": -5.33
+  }
+ ],
+ "petroleo": [
+  {
+   "s": "Brent",
+   "nombre": "Referencia internacional",
+   "precio": 91.63,
+   "ref": 91.63,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "WTI",
+   "nombre": "Referencia de EE. UU.",
+   "precio": 83.15,
+   "ref": 83.15,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  }
+ ],
+ "nq_niveles": {
+  "max_previo": 27306.75,
+  "min_previo": 26818.75,
+  "cierre_previo": 26924.5,
+  "vwap_previo": 27014.31
+ },
+ "calendario": [
+  {
+   "fecha": "2026-12-01T10:00:00-05:00",
+   "titulo": "ISM Manufacturing PMI",
+   "impacto": "medio",
+   "consenso": "55.0",
+   "anterior": "55.5"
+  },
+  {
+   "fecha": "2026-12-01T10:00:00-05:00",
+   "titulo": "JOLTS Job Openings",
+   "impacto": "medio",
+   "consenso": "7.44M",
+   "anterior": "7.52M"
+  },
+  {
+   "fecha": "2026-12-03T10:00:00-05:00",
+   "titulo": "ISM Services PMI",
+   "impacto": "medio",
+   "consenso": "54.6",
+   "anterior": "54.5"
+  },
+  {
+   "fecha": "2026-12-04T08:30:00-05:00",
+   "titulo": "Average Hourly Earnings m/m",
+   "impacto": "alto",
+   "consenso": "0.3%",
+   "anterior": "0.4%"
+  },
+  {
+   "fecha": "2026-12-04T08:30:00-05:00",
+   "titulo": "Non-Farm Employment Change",
+   "impacto": "alto",
+   "consenso": "92K",
+   "anterior": "165K"
+  },
+  {
+   "fecha": "2026-12-04T08:30:00-05:00",
+   "titulo": "Unemployment Rate",
+   "impacto": "alto",
+   "consenso": "4.1%",
+   "anterior": "4.1%"
+  },
+  {
+   "fecha": "2026-12-04T10:00:00-05:00",
+   "titulo": "Prelim UoM Consumer Sentiment",
+   "impacto": "medio",
+   "consenso": "53.4",
+   "anterior": "51.0"
+  },
+  {
+   "fecha": "2026-12-04T10:00:00-05:00",
+   "titulo": "Prelim UoM Inflation Expectations",
+   "impacto": "medio",
+   "consenso": null,
+   "anterior": "4.3%"
+  }
+ ],
+ "feriados": {
+  "2026-01-01": {
+   "t": "closed",
+   "n": "Año Nuevo"
+  },
+  "2026-01-19": {
+   "t": "closed",
+   "n": "Día de Martin Luther King Jr."
+  },
+  "2026-02-16": {
+   "t": "closed",
+   "n": "Día de los Presidentes"
+  },
+  "2026-04-03": {
+   "t": "closed",
+   "n": "Viernes Santo"
+  },
+  "2026-05-25": {
+   "t": "closed",
+   "n": "Día de los Caídos"
+  },
+  "2026-06-19": {
+   "t": "closed",
+   "n": "Juneteenth"
+  },
+  "2026-07-03": {
+   "t": "closed",
+   "n": "Día de la Independencia (observado)"
+  },
+  "2026-09-07": {
+   "t": "closed",
+   "n": "Día del Trabajo"
+  },
+  "2026-11-26": {
+   "t": "closed",
+   "n": "Día de Acción de Gracias"
+  },
+  "2026-11-27": {
+   "t": "early",
+   "n": "Viernes después de Acción de Gracias"
+  },
+  "2026-12-24": {
+   "t": "early",
+   "n": "Nochebuena"
+  },
+  "2026-12-25": {
+   "t": "closed",
+   "n": "Navidad"
+  },
+  "2027-01-01": {
+   "t": "closed",
+   "n": "Año Nuevo"
+  },
+  "2027-01-18": {
+   "t": "closed",
+   "n": "Día de Martin Luther King Jr."
+  },
+  "2027-02-15": {
+   "t": "closed",
+   "n": "Día de los Presidentes"
+  },
+  "2027-03-26": {
+   "t": "closed",
+   "n": "Viernes Santo"
+  },
+  "2027-05-31": {
+   "t": "closed",
+   "n": "Día de los Caídos"
+  },
+  "2027-06-18": {
+   "t": "closed",
+   "n": "Juneteenth (observado)"
+  },
+  "2027-07-05": {
+   "t": "closed",
+   "n": "Día de la Independencia (observado)"
+  },
+  "2027-09-06": {
+   "t": "closed",
+   "n": "Día del Trabajo"
+  },
+  "2027-11-25": {
+   "t": "closed",
+   "n": "Día de Acción de Gracias"
+  },
+  "2027-11-26": {
+   "t": "early",
+   "n": "Viernes después de Acción de Gracias"
+  },
+  "2027-12-24": {
+   "t": "closed",
+   "n": "Navidad (observado)"
+  }
+ }
+}
