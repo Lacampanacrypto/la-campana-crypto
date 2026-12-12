@@ -1,0 +1,375 @@
+{
+ "actualizado": "2026-12-12T14:34:20+00:00",
+ "cripto": {
+  "monedas": [
+   {
+    "s": "BTC",
+    "precio": 48172.0,
+    "cambio24h": 3.62,
+    "max24h": 47941.0,
+    "min24h": 45677.0
+   },
+   {
+    "s": "ETH",
+    "precio": 1474.42,
+    "cambio24h": 2.56,
+    "max24h": 1470.8,
+    "min24h": 1413.19
+   },
+   {
+    "s": "SOL",
+    "precio": 58.29,
+    "cambio24h": 2.63,
+    "max24h": 58.13,
+    "min24h": 55.98
+   }
+  ],
+  "global": {
+   "dominancia_btc": 54.51,
+   "cap_total": 1777190876554.0,
+   "cap_cambio24h": -0.47,
+   "volumen24h": 53424493506.0
+  }
+ },
+ "miedo_codicia": {
+  "hoy": {
+   "valor": 7,
+   "etiqueta": "Extreme Fear"
+  },
+  "ayer": {
+   "valor": 5,
+   "etiqueta": "Extreme Fear"
+  },
+  "semana": {
+   "valor": 9,
+   "etiqueta": "Extreme Fear"
+  },
+  "mes": {
+   "valor": 28,
+   "etiqueta": "Fear"
+  }
+ },
+ "btc_niveles": {
+  "vwap_diario": 47539.0,
+  "apertura_diaria": 46935.0,
+  "apertura_semanal": 46391.0,
+  "max_dia": 48195.0,
+  "min_dia": 46884.0
+ },
+ "futuros": [
+  {
+   "s": "NQ",
+   "nombre": "Futuros Nasdaq-100",
+   "precio": 26322.5,
+   "ref": 26322.5,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "ES",
+   "nombre": "Futuros S&P 500",
+   "precio": 7068.75,
+   "ref": 7068.75,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "Nikkei",
+   "nombre": "Japón",
+   "precio": 57595.53,
+   "ref": 57564.61,
+   "cambio_pct": 0.05,
+   "cambio": 30.922
+  },
+  {
+   "s": "Hang Seng",
+   "nombre": "Hong Kong",
+   "precio": 22227.41,
+   "ref": 22227.41,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "Stoxx 600",
+   "nombre": "Europa",
+   "precio": 642.58,
+   "ref": 643.67,
+   "cambio_pct": -0.17,
+   "cambio": -1.09
+  }
+ ],
+ "tasas": [
+  {
+   "s": "US10Y",
+   "nombre": "Bono a 10 años (%)",
+   "precio": 4.88,
+   "ref": 4.88,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "DXY",
+   "nombre": "Índice dólar",
+   "precio": 105.49,
+   "ref": 105.51,
+   "cambio_pct": -0.02,
+   "cambio": -0.017
+  },
+  {
+   "s": "VIX",
+   "nombre": "Volatilidad",
+   "precio": 23.25,
+   "ref": 23.25,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  }
+ ],
+ "megacaps": [
+  {
+   "s": "NVDA",
+   "nombre": "Nvidia",
+   "precio": 128.29,
+   "ref": 127.53,
+   "cambio_pct": 0.59,
+   "cambio": 0.759
+  },
+  {
+   "s": "AAPL",
+   "nombre": "Apple",
+   "precio": 339.46,
+   "ref": 338.65,
+   "cambio_pct": 0.24,
+   "cambio": 0.812
+  },
+  {
+   "s": "MSFT",
+   "nombre": "Microsoft",
+   "precio": 441.49,
+   "ref": 439.91,
+   "cambio_pct": 0.36,
+   "cambio": 1.58
+  },
+  {
+   "s": "AMZN",
+   "nombre": "Amazon",
+   "precio": 253.2,
+   "ref": 252.39,
+   "cambio_pct": 0.32,
+   "cambio": 0.809
+  },
+  {
+   "s": "META",
+   "nombre": "Meta",
+   "precio": 689.5,
+   "ref": 687.34,
+   "cambio_pct": 0.31,
+   "cambio": 2.16
+  },
+  {
+   "s": "GOOGL",
+   "nombre": "Alphabet",
+   "precio": 270.22,
+   "ref": 268.85,
+   "cambio_pct": 0.51,
+   "cambio": 1.37
+  },
+  {
+   "s": "TSLA",
+   "nombre": "Tesla",
+   "precio": 351.54,
+   "ref": 349.17,
+   "cambio_pct": 0.68,
+   "cambio": 2.371
+  }
+ ],
+ "petroleo": [
+  {
+   "s": "Brent",
+   "nombre": "Referencia internacional",
+   "precio": 83.04,
+   "ref": 84.77,
+   "cambio_pct": -2.04,
+   "cambio": -1.73
+  },
+  {
+   "s": "WTI",
+   "nombre": "Referencia de EE. UU.",
+   "precio": 77.2,
+   "ref": 77.2,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  }
+ ],
+ "nq_niveles": {
+  "max_previo": 26520.75,
+  "min_previo": 25961.0,
+  "cierre_previo": 26317.0,
+  "vwap_previo": 26271.19
+ },
+ "calendario": [
+  {
+   "fecha": "2026-12-08T09:30:00-05:00",
+   "titulo": "Treasury Sec Bessent Speaks",
+   "impacto": "medio",
+   "consenso": null,
+   "anterior": null
+  },
+  {
+   "fecha": "2026-12-09T14:00:00-05:00",
+   "titulo": "Federal Funds Rate",
+   "impacto": "alto",
+   "consenso": "4.25%",
+   "anterior": "4.00%"
+  },
+  {
+   "fecha": "2026-12-09T14:00:00-05:00",
+   "titulo": "FOMC Economic Projections",
+   "impacto": "alto",
+   "consenso": null,
+   "anterior": null
+  },
+  {
+   "fecha": "2026-12-09T14:00:00-05:00",
+   "titulo": "FOMC Statement",
+   "impacto": "alto",
+   "consenso": null,
+   "anterior": null
+  },
+  {
+   "fecha": "2026-12-09T14:30:00-05:00",
+   "titulo": "FOMC Press Conference",
+   "impacto": "alto",
+   "consenso": null,
+   "anterior": null
+  },
+  {
+   "fecha": "2026-12-10T08:30:00-05:00",
+   "titulo": "Core CPI m/m",
+   "impacto": "alto",
+   "consenso": "0.2%",
+   "anterior": "0.3%"
+  },
+  {
+   "fecha": "2026-12-10T08:30:00-05:00",
+   "titulo": "Core CPI y/y",
+   "impacto": "alto",
+   "consenso": "2.9%",
+   "anterior": "2.6%"
+  },
+  {
+   "fecha": "2026-12-10T08:30:00-05:00",
+   "titulo": "CPI m/m",
+   "impacto": "alto",
+   "consenso": "-0.1%",
+   "anterior": "0.4%"
+  },
+  {
+   "fecha": "2026-12-10T08:30:00-05:00",
+   "titulo": "CPI y/y",
+   "impacto": "alto",
+   "consenso": "3.7%",
+   "anterior": "3.7%"
+  },
+  {
+   "fecha": "2026-12-11T14:00:00-05:00",
+   "titulo": "FOMC Member Waller Speaks",
+   "impacto": "medio",
+   "consenso": null,
+   "anterior": null
+  }
+ ],
+ "feriados": {
+  "2026-01-01": {
+   "t": "closed",
+   "n": "Año Nuevo"
+  },
+  "2026-01-19": {
+   "t": "closed",
+   "n": "Día de Martin Luther King Jr."
+  },
+  "2026-02-16": {
+   "t": "closed",
+   "n": "Día de los Presidentes"
+  },
+  "2026-04-03": {
+   "t": "closed",
+   "n": "Viernes Santo"
+  },
+  "2026-05-25": {
+   "t": "closed",
+   "n": "Día de los Caídos"
+  },
+  "2026-06-19": {
+   "t": "closed",
+   "n": "Juneteenth"
+  },
+  "2026-07-03": {
+   "t": "closed",
+   "n": "Día de la Independencia (observado)"
+  },
+  "2026-09-07": {
+   "t": "closed",
+   "n": "Día del Trabajo"
+  },
+  "2026-11-26": {
+   "t": "closed",
+   "n": "Día de Acción de Gracias"
+  },
+  "2026-11-27": {
+   "t": "early",
+   "n": "Viernes después de Acción de Gracias"
+  },
+  "2026-12-24": {
+   "t": "early",
+   "n": "Nochebuena"
+  },
+  "2026-12-25": {
+   "t": "closed",
+   "n": "Navidad"
+  },
+  "2027-01-01": {
+   "t": "closed",
+   "n": "Año Nuevo"
+  },
+  "2027-01-18": {
+   "t": "closed",
+   "n": "Día de Martin Luther King Jr."
+  },
+  "2027-02-15": {
+   "t": "closed",
+   "n": "Día de los Presidentes"
+  },
+  "2027-03-26": {
+   "t": "closed",
+   "n": "Viernes Santo"
+  },
+  "2027-05-31": {
+   "t": "closed",
+   "n": "Día de los Caídos"
+  },
+  "2027-06-18": {
+   "t": "closed",
+   "n": "Juneteenth (observado)"
+  },
+  "2027-07-05": {
+   "t": "closed",
+   "n": "Día de la Independencia (observado)"
+  },
+  "2027-09-06": {
+   "t": "closed",
+   "n": "Día del Trabajo"
+  },
+  "2027-11-25": {
+   "t": "closed",
+   "n": "Día de Acción de Gracias"
+  },
+  "2027-11-26": {
+   "t": "early",
+   "n": "Viernes después de Acción de Gracias"
+  },
+  "2027-12-24": {
+   "t": "closed",
+   "n": "Navidad (observado)"
+  }
+ }
+}
