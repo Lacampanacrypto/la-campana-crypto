@@ -1,0 +1,333 @@
+{
+ "actualizado": "2026-12-26T12:48:13+00:00",
+ "cripto": {
+  "monedas": [
+   {
+    "s": "BTC",
+    "precio": 49209.0,
+    "cambio24h": -2.08,
+    "max24h": 50254.0,
+    "min24h": 48698.0
+   },
+   {
+    "s": "ETH",
+    "precio": 1571.03,
+    "cambio24h": -2.28,
+    "max24h": 1608.02,
+    "min24h": 1552.81
+   },
+   {
+    "s": "SOL",
+    "precio": 59.89,
+    "cambio24h": -3.8,
+    "max24h": 62.24,
+    "min24h": 59.56
+   }
+  ],
+  "global": {
+   "dominancia_btc": 55.32,
+   "cap_total": 1789441312518.0,
+   "cap_cambio24h": -6.09,
+   "volumen24h": 48614623284.0
+  }
+ },
+ "miedo_codicia": {
+  "hoy": {
+   "valor": 15,
+   "etiqueta": "Extreme Fear"
+  },
+  "ayer": {
+   "valor": 15,
+   "etiqueta": "Extreme Fear"
+  },
+  "semana": {
+   "valor": 12,
+   "etiqueta": "Extreme Fear"
+  },
+  "mes": {
+   "valor": 11,
+   "etiqueta": "Extreme Fear"
+  }
+ },
+ "btc_niveles": {
+  "vwap_diario": 49257.0,
+  "apertura_diaria": 49873.0,
+  "apertura_semanal": 46403.0,
+  "max_dia": 50106.0,
+  "min_dia": 48620.0
+ },
+ "futuros": [
+  {
+   "s": "NQ",
+   "nombre": "Futuros Nasdaq-100",
+   "precio": 28277.0,
+   "ref": 28272.5,
+   "cambio_pct": 0.02,
+   "cambio": 4.5
+  },
+  {
+   "s": "ES",
+   "nombre": "Futuros S&P 500",
+   "precio": 7496.5,
+   "ref": 7494.25,
+   "cambio_pct": 0.03,
+   "cambio": 2.25
+  },
+  {
+   "s": "Nikkei",
+   "nombre": "Japón",
+   "precio": 60280.1,
+   "ref": 60245.04,
+   "cambio_pct": 0.06,
+   "cambio": 35.062
+  },
+  {
+   "s": "Hang Seng",
+   "nombre": "Hong Kong",
+   "precio": 22674.88,
+   "ref": 22697.41,
+   "cambio_pct": -0.1,
+   "cambio": -22.529
+  },
+  {
+   "s": "Stoxx 600",
+   "nombre": "Europa",
+   "precio": 657.16,
+   "ref": 658.61,
+   "cambio_pct": -0.22,
+   "cambio": -1.45
+  }
+ ],
+ "tasas": [
+  {
+   "s": "US10Y",
+   "nombre": "Bono a 10 años (%)",
+   "precio": 5.03,
+   "ref": 5.03,
+   "cambio_pct": 0.08,
+   "cambio": 0.004
+  },
+  {
+   "s": "DXY",
+   "nombre": "Índice dólar",
+   "precio": 106.06,
+   "ref": 106.06,
+   "cambio_pct": 0.0,
+   "cambio": 0.004
+  },
+  {
+   "s": "VIX",
+   "nombre": "Volatilidad",
+   "precio": 14.82,
+   "ref": 14.82,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  }
+ ],
+ "megacaps": [
+  {
+   "s": "NVDA",
+   "nombre": "Nvidia",
+   "precio": 140.86,
+   "ref": 141.83,
+   "cambio_pct": -0.68,
+   "cambio": -0.97
+  },
+  {
+   "s": "AAPL",
+   "nombre": "Apple",
+   "precio": 345.53,
+   "ref": 345.67,
+   "cambio_pct": -0.04,
+   "cambio": -0.14
+  },
+  {
+   "s": "MSFT",
+   "nombre": "Microsoft",
+   "precio": 465.23,
+   "ref": 466.63,
+   "cambio_pct": -0.3,
+   "cambio": -1.4
+  },
+  {
+   "s": "AMZN",
+   "nombre": "Amazon",
+   "precio": 273.83,
+   "ref": 274.21,
+   "cambio_pct": -0.14,
+   "cambio": -0.381
+  },
+  {
+   "s": "META",
+   "nombre": "Meta",
+   "precio": 736.25,
+   "ref": 736.89,
+   "cambio_pct": -0.09,
+   "cambio": -0.64
+  },
+  {
+   "s": "GOOGL",
+   "nombre": "Alphabet",
+   "precio": 291.73,
+   "ref": 292.91,
+   "cambio_pct": -0.4,
+   "cambio": -1.18
+  },
+  {
+   "s": "TSLA",
+   "nombre": "Tesla",
+   "precio": 392.14,
+   "ref": 393.52,
+   "cambio_pct": -0.35,
+   "cambio": -1.38
+  }
+ ],
+ "petroleo": [
+  {
+   "s": "Brent",
+   "nombre": "Referencia internacional",
+   "precio": 87.73,
+   "ref": 90.8,
+   "cambio_pct": -3.38,
+   "cambio": -3.07
+  },
+  {
+   "s": "WTI",
+   "nombre": "Referencia de EE. UU.",
+   "precio": 80.53,
+   "ref": 80.93,
+   "cambio_pct": -0.49,
+   "cambio": -0.4
+  }
+ ],
+ "nq_niveles": {
+  "max_previo": 28389.5,
+  "min_previo": 28185.25,
+  "cierre_previo": 28277.0,
+  "vwap_previo": 28320.23
+ },
+ "calendario": [
+  {
+   "fecha": "2026-12-22T10:00:00-05:00",
+   "titulo": "CB Consumer Confidence",
+   "impacto": "medio",
+   "consenso": "101.6",
+   "anterior": "103.3"
+  },
+  {
+   "fecha": "2026-12-23T08:30:00-05:00",
+   "titulo": "Core PCE Price Index m/m",
+   "impacto": "alto",
+   "consenso": "0.2%",
+   "anterior": "0.3%"
+  },
+  {
+   "fecha": "2026-12-23T08:30:00-05:00",
+   "titulo": "Final GDP q/q",
+   "impacto": "alto",
+   "consenso": "4.3%",
+   "anterior": "4.3%"
+  },
+  {
+   "fecha": "2026-12-23T08:30:00-05:00",
+   "titulo": "Final GDP Price Index q/q",
+   "impacto": "medio",
+   "consenso": "1.9%",
+   "anterior": "1.9%"
+  }
+ ],
+ "feriados": {
+  "2026-01-01": {
+   "t": "closed",
+   "n": "Año Nuevo"
+  },
+  "2026-01-19": {
+   "t": "closed",
+   "n": "Día de Martin Luther King Jr."
+  },
+  "2026-02-16": {
+   "t": "closed",
+   "n": "Día de los Presidentes"
+  },
+  "2026-04-03": {
+   "t": "closed",
+   "n": "Viernes Santo"
+  },
+  "2026-05-25": {
+   "t": "closed",
+   "n": "Día de los Caídos"
+  },
+  "2026-06-19": {
+   "t": "closed",
+   "n": "Juneteenth"
+  },
+  "2026-07-03": {
+   "t": "closed",
+   "n": "Día de la Independencia (observado)"
+  },
+  "2026-09-07": {
+   "t": "closed",
+   "n": "Día del Trabajo"
+  },
+  "2026-11-26": {
+   "t": "closed",
+   "n": "Día de Acción de Gracias"
+  },
+  "2026-11-27": {
+   "t": "early",
+   "n": "Viernes después de Acción de Gracias"
+  },
+  "2026-12-24": {
+   "t": "early",
+   "n": "Nochebuena"
+  },
+  "2026-12-25": {
+   "t": "closed",
+   "n": "Navidad"
+  },
+  "2027-01-01": {
+   "t": "closed",
+   "n": "Año Nuevo"
+  },
+  "2027-01-18": {
+   "t": "closed",
+   "n": "Día de Martin Luther King Jr."
+  },
+  "2027-02-15": {
+   "t": "closed",
+   "n": "Día de los Presidentes"
+  },
+  "2027-03-26": {
+   "t": "closed",
+   "n": "Viernes Santo"
+  },
+  "2027-05-31": {
+   "t": "closed",
+   "n": "Día de los Caídos"
+  },
+  "2027-06-18": {
+   "t": "closed",
+   "n": "Juneteenth (observado)"
+  },
+  "2027-07-05": {
+   "t": "closed",
+   "n": "Día de la Independencia (observado)"
+  },
+  "2027-09-06": {
+   "t": "closed",
+   "n": "Día del Trabajo"
+  },
+  "2027-11-25": {
+   "t": "closed",
+   "n": "Día de Acción de Gracias"
+  },
+  "2027-11-26": {
+   "t": "early",
+   "n": "Viernes después de Acción de Gracias"
+  },
+  "2027-12-24": {
+   "t": "closed",
+   "n": "Navidad (observado)"
+  }
+ }
+}
