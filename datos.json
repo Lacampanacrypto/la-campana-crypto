@@ -1,0 +1,317 @@
+{
+ "actualizado": "2027-01-02T13:26:41+00:00",
+ "cripto": {
+  "monedas": [
+   {
+    "s": "BTC",
+    "precio": 47046.0,
+    "cambio24h": -4.93,
+    "max24h": 49525.0,
+    "min24h": 46495.0
+   },
+   {
+    "s": "ETH",
+    "precio": 1527.88,
+    "cambio24h": -5.85,
+    "max24h": 1624.91,
+    "min24h": 1518.74
+   },
+   {
+    "s": "SOL",
+    "precio": 57.48,
+    "cambio24h": -5.67,
+    "max24h": 61.21,
+    "min24h": 57.17
+   }
+  ],
+  "global": {
+   "dominancia_btc": 54.78,
+   "cap_total": 1728375406305.0,
+   "cap_cambio24h": -8.16,
+   "volumen24h": 52409213474.0
+  }
+ },
+ "miedo_codicia": {
+  "hoy": {
+   "valor": 12,
+   "etiqueta": "Extreme Fear"
+  },
+  "ayer": {
+   "valor": 19,
+   "etiqueta": "Extreme Fear"
+  },
+  "semana": {
+   "valor": 15,
+   "etiqueta": "Extreme Fear"
+  },
+  "mes": {
+   "valor": 13,
+   "etiqueta": "Extreme Fear"
+  }
+ },
+ "btc_niveles": {
+  "vwap_diario": 46936.0,
+  "apertura_diaria": 47320.0,
+  "apertura_semanal": 49249.0,
+  "max_dia": 47338.0,
+  "min_dia": 46346.0
+ },
+ "futuros": [
+  {
+   "s": "NQ",
+   "nombre": "Futuros Nasdaq-100",
+   "precio": 27493.25,
+   "ref": 27493.25,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "ES",
+   "nombre": "Futuros S&P 500",
+   "precio": 7315.5,
+   "ref": 7315.5,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "Nikkei",
+   "nombre": "Japón",
+   "precio": 61009.98,
+   "ref": 61060.46,
+   "cambio_pct": -0.08,
+   "cambio": -50.48
+  },
+  {
+   "s": "Hang Seng",
+   "nombre": "Hong Kong",
+   "precio": 22713.64,
+   "ref": 22773.48,
+   "cambio_pct": -0.26,
+   "cambio": -59.84
+  },
+  {
+   "s": "Stoxx 600",
+   "nombre": "Europa",
+   "precio": 662.88,
+   "ref": 662.68,
+   "cambio_pct": 0.03,
+   "cambio": 0.2
+  }
+ ],
+ "tasas": [
+  {
+   "s": "US10Y",
+   "nombre": "Bono a 10 años (%)",
+   "precio": 5.2,
+   "ref": 5.2,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "DXY",
+   "nombre": "Índice dólar",
+   "precio": 107.45,
+   "ref": 107.44,
+   "cambio_pct": 0.01,
+   "cambio": 0.007
+  },
+  {
+   "s": "VIX",
+   "nombre": "Volatilidad",
+   "precio": 17.68,
+   "ref": 17.69,
+   "cambio_pct": -0.06,
+   "cambio": -0.01
+  }
+ ],
+ "megacaps": [
+  {
+   "s": "NVDA",
+   "nombre": "Nvidia",
+   "precio": 134.45,
+   "ref": 134.85,
+   "cambio_pct": -0.3,
+   "cambio": -0.4
+  },
+  {
+   "s": "AAPL",
+   "nombre": "Apple",
+   "precio": 337.01,
+   "ref": 337.33,
+   "cambio_pct": -0.09,
+   "cambio": -0.318
+  },
+  {
+   "s": "MSFT",
+   "nombre": "Microsoft",
+   "precio": 456.5,
+   "ref": 457.31,
+   "cambio_pct": -0.18,
+   "cambio": -0.81
+  },
+  {
+   "s": "AMZN",
+   "nombre": "Amazon",
+   "precio": 269.72,
+   "ref": 270.02,
+   "cambio_pct": -0.11,
+   "cambio": -0.3
+  },
+  {
+   "s": "META",
+   "nombre": "Meta",
+   "precio": 701.78,
+   "ref": 703.13,
+   "cambio_pct": -0.19,
+   "cambio": -1.355
+  },
+  {
+   "s": "GOOGL",
+   "nombre": "Alphabet",
+   "precio": 280.51,
+   "ref": 281.25,
+   "cambio_pct": -0.26,
+   "cambio": -0.74
+  },
+  {
+   "s": "TSLA",
+   "nombre": "Tesla",
+   "precio": 389.6,
+   "ref": 389.99,
+   "cambio_pct": -0.1,
+   "cambio": -0.39
+  }
+ ],
+ "petroleo": [
+  {
+   "s": "Brent",
+   "nombre": "Referencia internacional",
+   "precio": 90.33,
+   "ref": 90.33,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  },
+  {
+   "s": "WTI",
+   "nombre": "Referencia de EE. UU.",
+   "precio": 80.87,
+   "ref": 80.87,
+   "cambio_pct": 0.0,
+   "cambio": 0.0
+  }
+ ],
+ "nq_niveles": null,
+ "calendario": [
+  {
+   "fecha": "2026-12-28T09:30:00-05:00",
+   "titulo": "President Trump Speaks",
+   "impacto": "medio",
+   "consenso": null,
+   "anterior": null
+  },
+  {
+   "fecha": "2026-12-30T14:00:00-05:00",
+   "titulo": "FOMC Meeting Minutes",
+   "impacto": "alto",
+   "consenso": null,
+   "anterior": null
+  },
+  {
+   "fecha": "2027-01-02T09:00:00-05:00",
+   "titulo": "President Trump Speaks",
+   "impacto": "medio",
+   "consenso": null,
+   "anterior": null
+  }
+ ],
+ "feriados": {
+  "2027-01-01": {
+   "t": "closed",
+   "n": "Año Nuevo"
+  },
+  "2027-01-18": {
+   "t": "closed",
+   "n": "Día de Martin Luther King Jr."
+  },
+  "2027-02-15": {
+   "t": "closed",
+   "n": "Día de los Presidentes"
+  },
+  "2027-03-26": {
+   "t": "closed",
+   "n": "Viernes Santo"
+  },
+  "2027-05-31": {
+   "t": "closed",
+   "n": "Día de los Caídos"
+  },
+  "2027-06-18": {
+   "t": "closed",
+   "n": "Juneteenth (observado)"
+  },
+  "2027-07-05": {
+   "t": "closed",
+   "n": "Día de la Independencia (observado)"
+  },
+  "2027-09-06": {
+   "t": "closed",
+   "n": "Día del Trabajo"
+  },
+  "2027-11-25": {
+   "t": "closed",
+   "n": "Día de Acción de Gracias"
+  },
+  "2027-11-26": {
+   "t": "early",
+   "n": "Viernes después de Acción de Gracias"
+  },
+  "2027-12-24": {
+   "t": "closed",
+   "n": "Navidad (observado)"
+  },
+  "2028-01-17": {
+   "t": "closed",
+   "n": "Día de Martin Luther King Jr."
+  },
+  "2028-02-21": {
+   "t": "closed",
+   "n": "Día de los Presidentes"
+  },
+  "2028-04-14": {
+   "t": "closed",
+   "n": "Viernes Santo"
+  },
+  "2028-05-29": {
+   "t": "closed",
+   "n": "Día de los Caídos"
+  },
+  "2028-06-19": {
+   "t": "closed",
+   "n": "Juneteenth"
+  },
+  "2028-07-03": {
+   "t": "early",
+   "n": "Víspera del Día de la Independencia"
+  },
+  "2028-07-04": {
+   "t": "closed",
+   "n": "Día de la Independencia"
+  },
+  "2028-09-04": {
+   "t": "closed",
+   "n": "Día del Trabajo"
+  },
+  "2028-11-23": {
+   "t": "closed",
+   "n": "Día de Acción de Gracias"
+  },
+  "2028-11-24": {
+   "t": "early",
+   "n": "Viernes después de Acción de Gracias"
+  },
+  "2028-12-25": {
+   "t": "closed",
+   "n": "Navidad"
+  }
+ }
+}
